@@ -29,6 +29,7 @@ export const PROFILE = {
   name: 'Son Trinh',
   handle: 'ngcsontrh',
   role: 'Software Engineer',
+  siteUrl: 'https://ngcsontrh.github.io',
   headline: "Hi, I'm Son Trinh.",
   intro:
     'Software Engineer focused on building scalable backend systems, desktop applications, and reliable cloud-native solutions. This page highlights my pinned open-source projects alongside a quick snapshot of my background.',

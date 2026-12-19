@@ -1,0 +1,7 @@
+# Allow all search engines and AI crawlers to index this portfolio
+User-agent: *
+Allow: /
+
+# Sitemap & LLM-friendly summary
+Sitemap: https://ngcsontrh.github.io/sitemap.xml
+# LLMs summary: https://ngcsontrh.github.io/llms.txt

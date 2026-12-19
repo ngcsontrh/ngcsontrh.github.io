@@ -34,6 +34,8 @@ export function HeroSection() {
             height={176}
             className="hero-avatar"
             loading="eager"
+            decoding="async"
+            fetchPriority="high"
           />
         </a>
       </div>
